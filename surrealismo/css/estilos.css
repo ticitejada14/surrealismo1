@@ -1,0 +1,854 @@
+*, *::before, *::after { box-sizing: border-box; }
+
+/* --- Estilos Generales y Variables --- */
+:root {
+    --color-primario: #D6D3C4; /* crema, letras*/
+    --color-secundario: #1A1F4A; /* azul, fondo */
+    --color-acento: #B02E3A; /* Un rojo para acentos */
+    --fuente-principal: 'Georgia', serif;
+    --fuente-secundaria: 'Helvetica', sans-serif;
+    --fuente-titulos: 'Cormorant Garamond', serif;
+    --fuente-parrafos: 'Inter Tight', sans-serif;
+}
+
+body {
+    margin: 0;
+    font-family: var(--fuente-secundaria);
+    background-color: var(--color-secundario);
+    color: var(--color-primario);
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: var(--color-primario);
+}
+
+p {
+    font-family: var(--fuente-parrafos);
+}
+
+/* --- Componentes Reutilizables (Botones) --- */
+.btn {
+    display: inline-block;
+    background-color: var(--color-acento);
+    color: #fff; /* Texto blanco para mejor contraste */
+    padding: 0.8rem 1.5rem;
+    margin-top: 1rem; /* Espacio sobre el botón */
+    border-radius: 5px;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #c94a57; /* Un rojo un poco más claro */
+    transform: translateY(-2px); /* Efecto sutil al pasar el ratón */
+}
+
+/* Modificador para un botón más pequeño */
+.btn-small {
+    padding: 0.6rem 1rem;
+    font-size: 0.8rem;
+}
+
+/* --- Cabecera (Header) --- */
+.header {
+    background-color: #1A1F4A;
+    padding: 1rem 0;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.logo-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.logo {
+    max-height: 80px; /* Aumentamos el tamaño del logo */
+}
+
+.navegacion ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap; /* Permite que los items pasen a la siguiente línea en pantallas pequeñas */
+    justify-content: center;
+    gap: 1rem;
+}
+
+.navegacion a {
+    font-family: var(--fuente-parrafos);
+    padding: 0.5rem 1rem;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.navegacion a:hover {
+    color: var(--color-acento);
+}
+
+/* --- Estilos del Menú Desplegable (Dropdown) --- */
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown-contenido {
+    display: none;
+    position: absolute;
+    background-color: #1A1F4A;
+    min-width: 200px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 10;
+    border-radius: 5px;
+    padding: 0.5rem 0;
+}
+
+.dropdown-contenido a {
+    color: var(--color-primario);
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    text-align: left;
+    font-weight: 400; /* Regular, para anular el bold heredado */
+}
+
+.dropdown-contenido a:hover {
+    background-color: var(--color-acento);
+    color: #fff;
+}
+
+.dropdown:hover .dropdown-contenido {
+    display: block;
+}
+
+/* --- Contenido Principal (Main) --- */
+.contenido-principal {
+    width: 100%;
+}
+
+/* Sección Hero */
+.hero {
+    height: 80vh;
+    background-image: url('../img/inicioprincipal.jpg'); /* Ruta a tu imagen principal */
+    background-size: cover;
+    background-position: center;
+}
+
+/* Sección de 3 Columnas */
+.info-columnas {
+    display: flex;
+    flex-direction: column; /* Apiladas en móvil por defecto */
+    padding: 2rem 1rem;
+    gap: 2rem;
+}
+
+.columna {
+    flex: 1; /* Ocupa el espacio disponible */
+}
+
+.columna.texto-central {
+    text-align: center;
+}
+
+.columna.texto-central p {
+    text-align: justify;
+}
+
+.columna h2 {
+    font-family: var(--fuente-parrafos); /* Usa Inter Tight */
+    color: var(--color-acento);
+    font-weight: 700; /* Bold */
+    /* font-style: italic; quitamos la itálica */
+}
+
+/* Título genérico para secciones */
+.titulo-seccion {
+    font-family: var(--fuente-parrafos); /* Usa Inter Tight */
+    color: var(--color-acento);
+    font-weight: 700; /* Bold */
+    text-align: center;
+    margin-top: 3rem; /* Espacio extra arriba */
+}
+
+/* Título para páginas internas */
+.titulo-pagina {
+    font-family: var(--fuente-titulos);
+    font-weight: 700;
+    font-style: italic;
+    text-align: center;
+    font-size: 2.5rem;
+    margin: 2rem 1rem 3rem 1rem;
+}
+
+/* --- Estilos para Páginas de Contenido (como surrealismo.html) --- */
+.contenedor-texto {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 1rem 3rem 1rem;
+}
+
+.parrafo-introductorio {
+    font-size: 1.2rem;
+    font-style: italic;
+    text-align: justify;
+    margin-bottom: 4rem;
+    color: #e8e6da; /* Un poco más claro para destacar */
+}
+
+.seccion-historia {
+    margin-bottom: 3rem;
+}
+
+.titulo-seccion-interno {
+    font-family: var(--fuente-parrafos);
+    color: var(--color-acento);
+    font-weight: 700;
+    border-bottom: 2px solid var(--color-acento);
+    padding-bottom: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.layout-dos-columnas {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.layout-dos-columnas-img {
+    max-width: 280px; /* Hacemos la imagen más pequeña en móvil */
+    margin: 0 auto; /* Centramos la imagen */
+}
+
+.layout-dos-columnas-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border: 3px solid var(--color-primario);
+}
+
+/* --- Estilos para la página de Artistas --- */
+.artista-pagina-seccion {
+    display: flex;
+    flex-wrap: wrap; /* Permite que el carrusel pase abajo */
+    gap: 1.5rem;
+    margin-top: 5rem; /* Usamos margen para separar toda la sección */
+    padding-top: 2rem; /* Añadimos un padding interno más pequeño */
+    border-top: 1px solid rgba(214, 211, 196, 0.2);
+}
+
+.artista-pagina-seccion:first-of-type {
+    border-top: none;
+    margin-top: 0; /* El primer artista no necesita margen superior */
+}
+
+.artista-pagina-img {
+    text-align: center; /* Centra el botón y la descripción */
+}
+
+.artista-pagina-img img {
+    border: 3px solid var(--color-primario);
+}
+
+.img-caption {
+    font-size: 0.9rem;
+    text-align: center;
+    font-style: italic;
+    margin-top: 0.5rem;
+}
+
+.artista-infobox {
+    border: 2px solid var(--color-secundario);
+    background-color: var(--color-primario); /* Fondo color tipografía (crema) */
+    color: var(--color-secundario); /* Letra color rojo */
+    border-radius: 5px;
+    padding: 1rem;
+    margin-top: 1.5rem;
+    text-align: left;
+    font-size: 0.9rem;
+}
+
+.artista-infobox ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.artista-infobox li {
+    padding: 0.3rem 0;
+}
+
+.artista-pagina-info {
+    flex: 1;
+}
+
+/* Modificador para la sección de artistas en el index */
+.artista-preview {
+    margin-top: 3rem;
+    align-items: center;
+}
+
+.artista-preview .titulo-seccion-interno {
+    /* Usamos h3 en el index, así que ajustamos el tamaño */
+    font-size: 1.5rem;
+}
+
+/* --- Sección de Obras en la página de Artista --- */
+.obras-artista-seccion {
+    margin-top: 2.5rem;
+    width: 100%; /* Ocupa todo el ancho disponible */
+}
+
+.subtitulo-obras {
+    font-family: var(--fuente-parrafos);
+    color: var(--color-primario);
+    font-weight: 700;
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* --- Sección Artista Destacado --- */
+.artista-destacado {
+    padding: 1rem 1rem 2rem 1rem; /* Ajustamos padding */
+}
+
+.artista-destacado-contenido {
+    display: flex;
+    flex-direction: column; /* Apilado en móvil */
+    gap: 2rem;
+    align-items: center;
+    text-align: left; /* Alinea el texto de la bio a la izquierda */
+}
+
+/* Añadimos espacio entre cada artista */
+.artista-destacado-contenido:not(:last-child) {
+    margin-bottom: 3rem;
+}
+
+.artista-imagen {
+    /* Necesario para que la imagen se ajuste correctamente dentro */
+    display: flex; 
+}
+
+.artista-imagen img {
+    border: 3px solid var(--color-primario); /* Borde más fino */
+}
+
+.contenedor-boton-centrado {
+    text-align: center;
+    padding-bottom: 3rem;
+}
+
+.artista-bio {
+    display: flex;
+    align-items: center; /* Centra el párrafo verticalmente */
+    justify-content: center;
+}
+
+/* --- Sección Carrusel de Obras --- */
+.carrusel-obras {
+    padding: 1rem 0;
+}
+
+.carrusel-contenedor {
+    display: flex;
+    overflow-x: auto; /* Habilita el scroll horizontal */
+    scroll-snap-type: x mandatory; /* Hace que el scroll se "pegue" a un item */
+    gap: 1.5rem;
+    padding: 1rem 2rem; /* Espacio para que se vea bien el scroll */
+    /* Ocultar la barra de scroll */
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+}
+
+.carrusel-contenedor::-webkit-scrollbar {
+    display: none; /* Chrome, Safari and Opera */
+}
+
+.carrusel-item {
+    flex: 0 0 300px; /* No crece, no se encoge, base de 300px */
+    position: relative;
+    overflow: hidden; /* Oculta partes de la imagen que se salgan */
+    border-radius: 5px;
+    scroll-snap-align: center; /* Centra el item al hacer scroll */
+    cursor: pointer;
+}
+
+/* Modificador para carrusel en página de artista */
+.carrusel-item-small {
+    /* Hacemos los items más pequeños para que se vean bien en el carrusel de la biografía */
+    flex: 0 0 220px; 
+}
+
+.carrusel-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.carrusel-item .obra-info {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to top, rgba(26, 31, 74, 0.9), rgba(26, 31, 74, 0));
+    color: #fff;
+    display: flex;
+    align-items: flex-end; /* Alinea el texto abajo */
+    padding: 1rem;
+    box-sizing: border-box;
+    opacity: 0; /* Oculto por defecto */
+    transition: opacity 0.4s ease;
+}
+
+.carrusel-item:hover .obra-info {
+    opacity: 1; /* Se muestra al hacer hover */
+}
+
+/* --- Sección Preview Galería --- */
+.galeria-preview {
+    padding: 1rem;
+}
+
+.galeria-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 columnas para que estén en una fila */
+    gap: 1rem;
+    max-width: 900px; /* Aumentamos el ancho para que las imágenes se vean bien */
+    margin: 0 auto; /* Centrar la cuadrícula */
+}
+
+.galeria-grid-item {
+    overflow: hidden;
+    position: relative; /* Necesario para posicionar el texto encima */
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.galeria-grid-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.galeria-grid-item:hover img {
+    transform: scale(1.05); /* Efecto de zoom sutil */
+}
+
+/* Estilos para la información superpuesta en la galería preview */
+.galeria-info {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to top, rgba(26, 31, 74, 0.9), transparent);
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 1rem;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.galeria-grid-item:hover .galeria-info {
+    opacity: 1;
+}
+
+.artista-nombre {
+    font-family: var(--fuente-titulos);
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin: 0;
+}
+
+/* --- Página de Galería Completa --- */
+.galeria-completa-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2 columnas en móvil */
+    gap: 1rem;
+    padding: 0 1rem 3rem 1rem;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.galeria-completa-grid a {
+    position: relative; /* Necesario para el overlay */
+    display: block;
+    overflow: hidden;
+    border-radius: 5px;
+}
+
+.galeria-completa-grid a img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.galeria-completa-grid a:hover img {
+    transform: scale(1.05);
+}
+
+.galeria-completa-info {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to top, rgba(26, 31, 74, 0.95), transparent);
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 1.5rem;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    text-align: left;
+}
+
+.galeria-completa-grid a:hover .galeria-completa-info {
+    opacity: 1;
+}
+
+.galeria-completa-info h3 {
+    font-family: var(--fuente-titulos);
+    margin: 0 0 0.25rem 0;
+    font-size: 1.4rem;
+}
+
+/* --- Estilos para la página de Obras --- */
+.obras-por-artista {
+    margin-bottom: 5rem;
+    padding-bottom: 3rem;
+    border-bottom: 1px solid rgba(214, 211, 196, 0.2);
+}
+
+.obras-por-artista:last-of-type {
+    border-bottom: none;
+}
+
+.obra-individual {
+    display: flex;
+    flex-direction: column; /* Mobile first */
+    gap: 1.5rem;
+    margin-top: 2.5rem;
+}
+
+.obra-individual-img img {
+    border: 3px solid var(--color-primario);
+}
+
+.obra-individual-info {
+    flex: 1;
+}
+
+.obra-individual-info h3 {
+    font-family: var(--fuente-parrafos);
+    color: var(--color-acento);
+    font-weight: 700;
+    font-size: 1.3rem;
+    margin-top: 0;
+}
+
+/* --- Pie de Página (Footer) --- */
+.footer {
+    background-color: var(--color-primario);
+    color: var(--color-secundario);
+    padding: 2rem 1rem;
+    text-align: center;
+}
+
+.footer-contenido {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.redes-sociales {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.redes-sociales img {
+    height: 24px;
+    width: auto;
+    mix-blend-mode: multiply; /* Ayuda a eliminar fondos blancos */
+    transition: opacity 0.3s ease;
+}
+
+.redes-sociales a:hover img {
+    opacity: 0.7;
+}
+
+/* --- Media Queries para Responsividad (Diseño Adaptable) --- */
+/* Para tablets y pantallas medianas */
+@media (min-width: 768px) {
+    .info-columnas {
+        flex-direction: row; /* Columnas en horizontal */
+        padding: 3rem;
+        align-items: center; /* Alinea verticalmente los items */
+    }
+
+    .artista-pagina-seccion {
+        flex-direction: row;
+        gap: 2.5rem;
+    }
+
+    .artista-pagina-img {
+        flex-basis: 250px;
+        flex-shrink: 0;
+        margin: 0; /* Reseteamos el margen para el layout de escritorio */
+    }
+
+    .artista-preview .artista-pagina-img {
+        flex-basis: 180px; /* Hacemos la imagen más pequeña en el index */
+    }
+
+
+    .artista-pagina-info {
+    /* No se necesita nada específico aquí para escritorio, 
+       hereda el comportamiento flex-grow de su clase base */
+    .obra-individual {
+        flex-direction: row;
+        gap: 2.5rem;
+    }
+
+    .obra-individual-img {
+        flex-basis: 40%; /* La imagen ocupa el 40% */
+        flex-shrink: 0;
+    }
+
+    .obra-individual-info {
+        flex-basis: 60%; /* El texto ocupa el 60% */
+    }
+
+    .layout-dos-columnas {
+        flex-direction: row;
+        align-items: flex-start;
+    }
+
+    .layout-dos-columnas-img {
+        flex-basis: 200px; /* Hacemos la imagen más pequeña en escritorio */
+        flex-shrink: 0;
+    }
+
+    .artista-destacado-contenido {
+        flex-direction: row; /* Lado a lado en tablets y escritorio */
+        max-width: 800px; /* Ancho máximo del contenedor del artista */
+        margin-left: auto;
+        margin-right: auto;
+        align-items: center; /* Centramos verticalmente la imagen y el texto */
+    }
+    .artista-imagen {
+        flex-basis: 150px; /* Ancho base de 150px para la imagen */
+        flex-shrink: 0; /* Evitamos que la imagen se encoja */
+    }
+    .artista-imagen img {
+        height: auto; /* Dejamos que la altura se ajuste automáticamente */
+        object-fit: cover; /* La imagen cubre el espacio sin deformarse */
+        width: 100%; 
+    }
+    .footer-contenido {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+}
+/* <-- Esta llave cierra el @media (min-width: 768px) */
+
+/* Para pantallas de escritorio */
+@media (min-width: 1024px) {
+    .navegacion ul {
+        gap: 2rem;
+    }
+
+    .info-columnas {
+        max-width: 1200px;
+        margin: 0 auto; /* Centra el contenedor de columnas */
+    }
+
+    .galeria-completa-grid {
+        grid-template-columns: repeat(4, 1fr); /* 4 columnas en escritorio */
+        gap: 1.5rem;
+    }
+}
+
+/* --- Estilos para la página de Historia del Surrealismo --- */
+.pagina-historia {
+    background-image: linear-gradient(rgba(26, 31, 74, 0.8), rgba(26, 31, 74, 0.8)), url('../img/obramiro.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.pagina-historia .contenido-principal {
+    background-color: transparent;
+}
+
+.pagina-historia .contenedor-texto {
+    background-color: rgba(26, 31, 74, 0.85);
+    padding: 2.5rem;
+    border-radius: 10px;
+}
+
+/* --- Estilos para la página de Contacto --- */
+.pagina-contacto {
+    background-image: linear-gradient(rgba(26, 31, 74, 0.7), rgba(26, 31, 74, 0.7)), url('../img/obradali.png');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; /* La imagen de fondo no se mueve con el scroll */
+}
+
+.pagina-contacto .contenido-principal {
+    background-color: transparent; /* Hacemos el fondo del main transparente */
+}
+
+.contenedor-formulario {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 0 1rem 4rem 1rem;
+}
+
+.formulario-contacto {
+    background-color: rgba(26, 31, 74, 0.8); /* Fondo azul oscuro semitransparente */
+    border: 1px solid var(--color-acento);
+    padding: 2.5rem;
+    border-radius: 10px;
+}
+
+.campo-formulario {
+    margin-bottom: 1.5rem;
+}
+
+.campo-formulario label,
+.campo-formulario legend {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-family: var(--fuente-parrafos);
+    font-weight: 700;
+    color: var(--color-primario);
+}
+
+.campo-formulario input[type="text"],
+.campo-formulario input[type="email"],
+.campo-formulario textarea,
+.campo-formulario select {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid rgba(214, 211, 196, 0.4);
+    background-color: var(--color-secundario);
+    color: var(--color-primario);
+    border-radius: 5px;
+    font-family: var(--fuente-parrafos);
+    font-size: 1rem;
+}
+
+.campo-formulario input[type="text"]:focus,
+.campo-formulario input[type="email"]:focus,
+.campo-formulario textarea:focus,
+.campo-formulario select:focus {
+    outline: none;
+    border-color: var(--color-acento);
+    box-shadow: 0 0 5px var(--color-acento);
+}
+
+.campo-formulario fieldset {
+    border: none;
+    padding: 0;
+    margin: 0;
+}
+
+.opciones-radio {
+    display: flex;
+    gap: 2rem;
+    margin-top: 0.5rem;
+}
+
+.opciones-radio label {
+    font-weight: 400;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+/* --- Estilos para el Modal de Obras --- */
+.modal {
+    display: none; /* Oculto por defecto */
+    position: fixed; /* Se queda en su lugar */
+    z-index: 100; /* Se asegura de que esté al frente */
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto; /* Habilita el scroll si el contenido es muy grande */
+    background-color: rgba(0,0,0,0.8); /* Fondo negro con opacidad */
+}
+
+.modal-contenido {
+    background-color: var(--color-secundario);
+    margin: 10% auto; /* 10% desde arriba y centrado horizontalmente */
+    padding: 2rem;
+    border: 1px solid var(--color-acento);
+    width: 80%;
+    max-width: 700px;
+    border-radius: 10px;
+    position: relative;
+    animation: animarModal 0.5s;
+}
+
+@keyframes animarModal {
+    from {top: -300px; opacity: 0}
+    to {top: 0; opacity: 1}
+}
+
+.modal-cerrar {
+    color: var(--color-primario);
+    position: absolute;
+    top: 1rem;
+    right: 1.5rem;
+    font-size: 2rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.modal-cerrar:hover,
+.modal-cerrar:focus {
+    color: var(--color-acento);
+    text-decoration: none;
+}
+
+.modal-img {
+    width: 100%;
+    margin-bottom: 1.5rem;
+    border: 3px solid var(--color-primario);
+}
+
+.modal-info h3 {
+    font-family: var(--fuente-titulos);
+    color: var(--color-acento);
+    font-size: 1.8rem;
+    margin-top: 0;
+}
+}

@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,700&family=Inter+Tight:wght@400;700&display=swap" rel="stylesheet">
+    <title>Obras del Surrealismo</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo-container">
+            <img src="img/logotipo.png" alt="" class="logo">
+        </div>
+        <nav class="navegacion">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="surrealismo.html">Surrealismo</a></li>
+                <li class="dropdown">
+                    <a href="artistas.html" class="dropbtn">Artistas</a>
+                    <div class="dropdown-contenido">
+                        <a href="artistas.html#dali">Salvador Dalí</a>
+                        <a href="artistas.html#varo">Remedios Varo</a>
+                        <a href="artistas.html#carrington">Leonora Carrington</a>
+                        <a href="artistas.html#magritte">René Magritte</a>
+                        <a href="artistas.html#miro">Joan Miró</a>
+                    </div>
+                </li>
+                <li class="dropdown">
+                    <a href="obras.html" class="dropbtn">Obras</a>
+                    <div class="dropdown-contenido">
+                        <a href="obras.html#obras-dali">Salvador Dalí</a>
+                        <a href="obras.html#obras-varo">Remedios Varo</a>
+                        <a href="obras.html#obras-carrington">Leonora Carrington</a>
+                        <a href="obras.html#obras-magritte">René Magritte</a>
+                        <a href="obras.html#obras-miro">Joan Miró</a>
+                    </div>
+                </li>
+                <li><a href="galería.html">Galería</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="contenido-principal">
+        <h1 class="titulo-pagina">OBRAS DESTACADAS</h1>
+
+        <div class="contenedor-texto">
+            <!-- Obras de Salvador Dalí -->
+            <section id="obras-dali" class="obras-por-artista">
+                <h2 class="titulo-seccion-interno">Obras de Salvador Dalí</h2>
+                <div class="carrusel-obras">
+                    <div class="carrusel-contenedor">
+                        <div class="carrusel-item" data-modal-target="#modal-dali-1">
+                            <img src="img/obradali.png" alt="La Persistencia de la Memoria">
+                            <div class="obra-info"><p class="obra-titulo">La Persistencia de la Memoria</p></div>
+                        </div>
+                        <div class="carrusel-item" data-modal-target="#modal-dali-2">
+                            <img src="img/obradali2.jpg" alt="Los Elefantes">
+                            <div class="obra-info"><p class="obra-titulo">Los Elefantes</p></div>
+                        </div>
+                        <div class="carrusel-item" data-modal-target="#modal-dali-3">
+                            <img src="img/obradali3.jpg" alt="Cisnes Reflejando Elefantes">
+                            <div class="obra-info"><p class="obra-titulo">Cisnes Reflejando Elefantes</p></div>
+                        </div>
+                        <div class="carrusel-item" data-modal-target="#modal-dali-4">
+                            <img src="img/obradali4.jpg" alt="La Metamorfosis de Narciso">
+                            <div class="obra-info"><p class="obra-titulo">La Metamorfosis de Narciso</p></div>
+                        </div>
+                        <div class="carrusel-item" data-modal-target="#modal-dali-5">
+                            <img src="img/obradali5.jpg" alt="La Tentación de San Antonio">
+                            <div class="obra-info"><p class="obra-titulo">La Tentación de San Antonio</p></div>
+                        </div>
+                        <div class="carrusel-item" data-modal-target="#modal-dali-6">
+                            <img src="img/obradali6.jpg" alt="La Jirafa en Llamas">
+                            <div class="obra-info"><p class="obra-titulo">La Jirafa en Llamas</p></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Obras de Remedios Varo -->
+            <section id="obras-varo" class="obras-por-artista">
+                <h2 class="titulo-seccion-interno">Obras de Remedios Varo</h2>
+                <div class="carrusel-obras">
+                    <div class="carrusel-contenedor">
+                        <div class="carrusel-item" data-modal-target="#modal-varo-1">
+                            <img src="img/obraremedios.jpg" alt="Creación de las Aves">
+                            <div class="obra-info"><p class="obra-titulo">Creación de las Aves</p></div>
+                        </div>
+                        <div class="carrusel-item" data-modal-target="#modal-varo-2">
+                            <img src="img/obraremedios2.jpg" alt="Naturaleza Muerta Resucitando">
+                            <div class="obra-info"><p class="obra-titulo">Naturaleza Muerta Resucitando</p></div>
+                        </div>
+                        <div class="carrusel-item" data-modal-target="#modal-varo-3">
+                            <img src="img/obraremedios3.jpg" alt="Presencia Inquietante">
+                            <div class="obra-info"><p class="obra-titulo">Presencia Inquietante</p></div>
+                        </div>
+                        <div class="carrusel-item" data-modal-target="#modal-varo-4">
+                            <img src="img/obraremedios4.jpg" alt="Simpatía">
+                            <div class="obra-info"><p class="obra-titulo">Simpatía</p></div>
+                        </div>
+                        <div class="carrusel-item" data-modal-target="#modal-varo-5">
+                            <img src="img/obraremedios5.jpg" alt="Papilla Estelar">
+                            <div class="obra-info"><p class="obra-titulo">Papilla Estelar</p></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Obras de Leonora Carrington -->
+            <section id="obras-carrington" class="obras-por-artista">
+                <h2 class="titulo-seccion-interno">Obras de Leonora Carrington</h2>
+                <div class="carrusel-obras">
+                    <div class="carrusel-contenedor">
+                        <div class="carrusel-item" data-modal-target="#modal-carrington-1">
+                            <img src="img/obraleonora.jpg" alt="Equinoxio">
+                            <div class="obra-info"><p class="obra-titulo">El Mundo Mágico de los Mayas (Equinoxio)</p></div>
+                        </div>
+                        <div class="carrusel-item" data-modal-target="#modal-carrington-2">
+                            <img src="img/obraleonora2.jpg" alt="El Huerto en la Isla Fluvial">
+                            <div class="obra-info"><p class="obra-titulo">El Huerto en la Isla Fluvial</p></div>
+                        </div>
+                        <div class="carrusel-item" data-modal-target="#modal-carrington-3">
+                            <img src="img/obraleonora3.jpg" alt="Las Pompas del Subsuelo">
+                            <div class="obra-info"><p class="obra-titulo">Las Pompas del Subsuelo</p></div>
+                        </div>
+                        <div class="carrusel-item" data-modal-target="#modal-carrington-4">
+                            <img src="img/obraleonora4.jpg" alt="Abajo">
+                            <div class="obra-info"><p class="obra-titulo">Abajo</p></div>
+                        </div>
+                        <div class="carrusel-item" data-modal-target="#modal-carrington-5">
+                            <img src="img/obraleonora5.jpg" alt="Carro de Molly Malone">
+                            <div class="obra-info"><p class="obra-titulo">Carro de Molly Malone</p></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Obras de René Magritte -->
+            <section id="obras-magritte" class="obras-por-artista">
+                <h2 class="titulo-seccion-interno">Obras de René Magritte</h2>
+                <div class="carrusel-obras">
+                    <div class="carrusel-contenedor">
+                        <div class="carrusel-item" data-modal-target="#modal-magritte-1">
+                            <img src="img/obrarene.jpg" alt="Los Amantes">
+                            <div class="obra-info"><p class="obra-titulo">Los Amantes</p></div>
+                        </div>
+                        <div class="carrusel-item" data-modal-target="#modal-magritte-2">
+                            <img src="img/obrarene2.jpg" alt="El Hijo del Hombre">
+                            <div class="obra-info"><p class="obra-titulo">El Hijo del Hombre</p></div>
+                        </div>
+                        <div class="carrusel-item" data-modal-target="#modal-magritte-3">
+                            <img src="img/obrarene3.jpg" alt="La Traición de las Imágenes">
+                            <div class="obra-info"><p class="obra-titulo">La Traición de las Imágenes</p></div>
+                        </div>
+                        <div class="carrusel-item" data-modal-target="#modal-magritte-4">
+                            <img src="img/obrarene4.jpg" alt="La Lámpara Filosófica">
+                            <div class="obra-info"><p class="obra-titulo">La Lámpara Filosófica</p></div>
+                        </div>
+                        <div class="carrusel-item" data-modal-target="#modal-magritte-5">
+                            <img src="img/obrarene5.jpg" alt="Memoria">
+                            <div class="obra-info"><p class="obra-titulo">Memoria</p></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Obras de Joan Miró -->
+            <section id="obras-miro" class="obras-por-artista">
+                <h2 class="titulo-seccion-interno">Obras de Joan Miró</h2>
+                <div class="carrusel-obras">
+                    <div class="carrusel-contenedor">
+                        <div class="carrusel-item" data-modal-target="#modal-miro-1">
+                            <img src="img/obramiro.jpg" alt="El Carnaval de Arlequín">
+                            <div class="obra-info"><p class="obra-titulo">El Carnaval de Arlequín</p></div>
+                        </div>
+                        <div class="carrusel-item" data-modal-target="#modal-miro-2">
+                            <img src="img/obramiro2.jpg" alt="La Sonrisa de Alas Flameantes">
+                            <div class="obra-info"><p class="obra-titulo">La Sonrisa de Alas Flameantes</p></div>
+                        </div>
+                        <div class="carrusel-item" data-modal-target="#modal-miro-3">
+                            <img src="img/obramiro3.jpg" alt="Tierra Labrada">
+                            <div class="obra-info"><p class="obra-titulo">Tierra Labrada</p></div>
+                        </div>
+                        <div class="carrusel-item" data-modal-target="#modal-miro-4">
+                            <img src="img/obramiro4.jpg" alt="Paisaje Catalán o El cazador">
+                            <div class="obra-info"><p class="obra-titulo">Paisaje Catalán o El cazador</p></div>
+                        </div>
+                        <div class="carrusel-item" data-modal-target="#modal-miro-5">
+                            <img src="img/obramiro5.jpg" alt="Mujer y Perro Frente a la Luna">
+                            <div class="obra-info"><p class="obra-titulo">Mujer y Perro Frente a la Luna</p></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Modales para las obras -->
+    <div id="modal-dali-1" class="modal" role="dialog" aria-modal="true" aria-labelledby="titulo-modal-dali-1">
+        <div class="modal-contenido">
+            <span class="modal-cerrar">&times;</span>
+            <img src="img/obradali.png" alt="La Persistencia de la Memoria" class="modal-img">
+            <div class="modal-info" >
+                <h3 id="titulo-modal-dali-1">La Persistencia de la Memoria</h3>
+                <p><strong>Fecha:</strong> 1931</p>
+                <p><strong>Tipo:</strong> Óleo sobre lienzo</p>
+                <p><strong>Dimensiones:</strong> 24.1 cm x 33 cm</p>
+                <p>Posiblemente la obra más icónica del surrealismo, representa relojes blandos derritiéndose en un paisaje onírico. Dalí afirmó que la inspiración provino de un queso Camembert derritiéndose al sol, simbolizando la relatividad del tiempo y el espacio.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-dali-2" class="modal" role="dialog" aria-modal="true" aria-labelledby="titulo-modal-dali-2">
+        <div class="modal-contenido">
+            <span class="modal-cerrar">&times;</span>
+            <img src="img/obradali2.jpg" alt="Los Elefantes" class="modal-img">
+            <div class="modal-info" >
+                <h3 id="titulo-modal-dali-2">Los Elefantes</h3>
+                <p><strong>Fecha:</strong> 1948</p>
+                <p><strong>Tipo:</strong> Óleo sobre lienzo</p>
+                <p><strong>Dimensiones:</strong> 49 cm x 60 cm</p>
+                <p>Esta obra es un ejemplo de la imaginería onírica de Dalí, con elefantes de patas largas y delgadas que llevan obeliscos sobre sus lomos, simbolizando la desproporción y la fragilidad.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-dali-3" class="modal" role="dialog" aria-modal="true" aria-labelledby="titulo-modal-dali-3">
+        <div class="modal-contenido">
+            <span class="modal-cerrar">&times;</span>
+            <img src="img/obradali3.jpg" alt="Cisnes Reflejando Elefantes" class="modal-img">
+            <div class="modal-info" >
+                <h3 id="titulo-modal-dali-3">Cisnes Reflejando Elefantes</h3>
+                <p><strong>Fecha:</strong> 1937</p>
+                <p><strong>Tipo:</strong> Óleo sobre lienzo</p>
+                <p><strong>Dimensiones:</strong> 51 cm x 77 cm</p>
+                <p>Una obra maestra del método paranoico-crítico de Dalí, donde la imagen de cisnes se transforma en elefantes al reflejarse en el agua, explorando la dualidad y la percepción.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-dali-4" class="modal" role="dialog" aria-modal="true" aria-labelledby="titulo-modal-dali-4">
+        <div class="modal-contenido">
+            <span class="modal-cerrar">&times;</span>
+            <img src="img/obradali4.jpg" alt="La Metamorfosis de Narciso" class="modal-img">
+            <div class="modal-info" >
+                <h3 id="titulo-modal-dali-4">La Metamorfosis de Narciso</h3>
+                <p><strong>Fecha:</strong> 1937</p>
+                <p><strong>Tipo:</strong> Óleo sobre lienzo</p>
+                <p><strong>Dimensiones:</strong> 51.1 cm x 78.1 cm</p>
+                <p>Dalí reinterpreta el mito griego de Narciso, mostrando la transformación del joven en una flor, con una mano de piedra que emerge del reflejo, simbolizando la muerte y la renovación.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-dali-5" class="modal" role="dialog" aria-modal="true" aria-labelledby="titulo-modal-dali-5">
+        <div class="modal-contenido">
+            <span class="modal-cerrar">&times;</span>
+            <img src="img/obradali5.jpg" alt="La Tentación de San Antonio" class="modal-img">
+            <div class="modal-info" >
+                <h3 id="titulo-modal-dali-5">La Tentación de San Antonio</h3>
+                <p><strong>Fecha:</strong> 1946</p>
+                <p><strong>Tipo:</strong> Óleo sobre lienzo</p>
+                <p><strong>Dimensiones:</strong> 89.7 cm x 119.5 cm</p>
+                <p>San Antonio se enfrenta a una procesión de elefantes con patas de araña que llevan símbolos de tentación, como una copa de oro y un obelisco, en un paisaje desolado.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-dali-6" class="modal" role="dialog" aria-modal="true" aria-labelledby="titulo-modal-dali-6">
+        <div class="modal-contenido">
+            <span class="modal-cerrar">&times;</span>
+            <img src="img/obradali6.jpg" alt="La Jirafa en Llamas" class="modal-img">
+            <div class="modal-info" >
+                <h3 id="titulo-modal-dali-6">La Jirafa en Llamas</h3>
+                <p><strong>Fecha:</strong> 1937</p>
+                <p><strong>Tipo:</strong> Óleo sobre tabla</p>
+                <p><strong>Dimensiones:</strong> 35 cm x 27 cm</p>
+                <p>Una jirafa ardiendo en un paisaje desolado, con figuras femeninas que tienen cajones abiertos en sus cuerpos, simbolizando la angustia y el caos de la guerra.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-varo-1" class="modal" role="dialog" aria-modal="true" aria-labelledby="titulo-modal-varo-1">
+        <div class="modal-contenido">
+            <span class="modal-cerrar">&times;</span>
+            <img src="img/obraremedios.jpg" alt="Creación de las Aves" class="modal-img">
+            <div class="modal-info" >
+                <h3 id="titulo-modal-varo-1">Creación de las Aves</h3>
+                <p><strong>Fecha:</strong> 1957</p>
+                <p><strong>Tipo:</strong> Óleo sobre masonite</p>
+                <p><strong>Dimensiones:</strong> 61.5 cm x 41.5 cm</p>
+                <p>Esta obra muestra a una figura similar a una lechuza, un ser mágico que combina la sabiduría y la creatividad. Utilizando una lupa para canalizar la luz estelar y un instrumento musical, da vida a pequeñas aves que vuelan desde su mesa de trabajo, en una alegoría del proceso creativo.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-varo-2" class="modal" role="dialog" aria-modal="true" aria-labelledby="titulo-modal-varo-2">
+        <div class="modal-contenido">
+            <span class="modal-cerrar">&times;</span>
+            <img src="img/obraremedios2.jpg" alt="Naturaleza Muerta Resucitando" class="modal-img">
+            <div class="modal-info" >
+                <h3 id="titulo-modal-varo-2">Naturaleza Muerta Resucitando</h3>
+                <p><strong>Fecha:</strong> 1963</p>
+                <p><strong>Tipo:</strong> Óleo sobre lienzo</p>
+                <p><strong>Dimensiones:</strong> 109.9 cm x 80.1 cm</p>
+                <p>La última obra de Varo, donde objetos inanimados en una mesa levitan y giran alrededor de una vela, simbolizando la energía cósmica y la transformación.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-varo-3" class="modal" role="dialog" aria-modal="true" aria-labelledby="titulo-modal-varo-3">
+        <div class="modal-contenido">
+            <span class="modal-cerrar">&times;</span>
+            <img src="img/obraremedios3.jpg" alt="Presencia Inquietante" class="modal-img">
+            <div class="modal-info" >
+                <h3 id="titulo-modal-varo-3">Presencia Inquietante</h3>
+                <p><strong>Fecha:</strong> 1959</p>
+                <p><strong>Tipo:</strong> Óleo sobre lienzo</p>
+                <p><strong>Dimensiones:</strong> 55 cm x 38 cm</p>
+                <p>Una mujer sentada en una mesa de la que emerge una planta, mientras un rostro masculino aparece detrás de su silla, representando pensamientos intrusivos y la ansiedad.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-varo-4" class="modal" role="dialog" aria-modal="true" aria-labelledby="titulo-modal-varo-4">
+        <div class="modal-contenido">
+            <span class="modal-cerrar">&times;</span>
+            <img src="img/obraremedios4.jpg" alt="Simpatía" class="modal-img">
+            <div class="modal-info" >
+                <h3 id="titulo-modal-varo-4">Simpatía</h3>
+                <p><strong>Fecha:</strong> 1955</p>
+                <p><strong>Tipo:</strong> Óleo sobre lienzo</p>
+                <p><strong>Dimensiones:</strong> 95.9 cm x 85.1 cm</p>
+                <p>Una mujer con cabello de fuego y un gato naranja en una escena doméstica surrealista, donde el agua derramada se convierte en un río y chispas de energía conectan a los personajes.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-varo-5" class="modal" role="dialog" aria-modal="true" aria-labelledby="titulo-modal-varo-5">
+        <div class="modal-contenido">
+            <span class="modal-cerrar">&times;</span>
+            <img src="img/obraremedios5.jpg" alt="Papilla Estelar" class="modal-img">
+            <div class="modal-info" >
+                <h3 id="titulo-modal-varo-5">Papilla Estelar</h3>
+                <p><strong>Fecha:</strong> 1958</p>
+                <p><strong>Tipo:</strong> Óleo sobre masonite</p>
+                <p><strong>Dimensiones:</strong> 91 cm x 61 cm</p>
+                <p>Una figura femenina muele "polvo de estrellas" para alimentar a una luna cautiva en una jaula, simbolizando la esperanza y la transformación en un contexto de exilio y aislamiento.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-carrington-1" class="modal" role="dialog" aria-modal="true" aria-labelledby="titulo-modal-carrington-1">
+        <div class="modal-contenido">
+            <span class="modal-cerrar">&times;</span>
+            <img src="img/obraleonora.jpg" alt="Equinoxio" class="modal-img">
+            <div class="modal-info" >
+                <h3 id="titulo-modal-carrington-1">El Mundo Mágico de los Mayas</h3>
+                <p><strong>Fecha:</strong> 1964</p>
+                <p><strong>Tipo:</strong> Mural</p>
+                <p><strong>Dimensiones:</strong> 240 cm x 450 cm</p>
+                <p>Este mural, originalmente titulado "El Mundo Mágico de los Mayas", es una compleja composición que fusiona la mitología maya, el folclore celta y el simbolismo alquímico. Carrington crea un universo vibrante donde dioses, demonios y seres híbridos coexisten en un tapiz narrativo.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-carrington-2" class="modal" role="dialog" aria-modal="true" aria-labelledby="titulo-modal-carrington-2">
+        <div class="modal-contenido">
+            <span class="modal-cerrar">&times;</span>
+            <img src="img/obraleonora2.jpg" alt="El Huerto en la Isla Fluvial" class="modal-img">
+            <div class="modal-info" >
+                <h3 id="titulo-modal-carrington-2">El Huerto en la Isla Fluvial</h3>
+                <p><strong>Fecha:</strong> 1946</p>
+                <p><strong>Tipo:</strong> Temple sobre tabla</p>
+                <p><strong>Dimensiones:</strong> 30 cm x 50 cm</p>
+                <p>Una visión etérea de un huerto en una isla, con figuras estilizadas y una perspectiva que recuerda al Renacimiento, reflejando la influencia de su infancia y su exilio.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-carrington-3" class="modal" role="dialog" aria-modal="true" aria-labelledby="titulo-modal-carrington-3">
+        <div class="modal-contenido">
+            <span class="modal-cerrar">&times;</span>
+            <img src="img/obraleonora3.jpg" alt="Las Pompas del Subsuelo" class="modal-img">
+            <div class="modal-info" >
+                <h3 id="titulo-modal-carrington-3">Las Pompas del Subsuelo</h3>
+                <p><strong>Fecha:</strong> 1947</p>
+                <p><strong>Tipo:</strong> Óleo sobre lienzo</p>
+                <p><strong>Dimensiones:</strong> 58.5 cm x 93 cm</p>
+                <p>Un paisaje nocturno donde criaturas del inframundo se reúnen para una ceremonia, con figuras híbridas y un estilo místico que explora temas narrativos y oníricos.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-carrington-4" class="modal" role="dialog" aria-modal="true" aria-labelledby="titulo-modal-carrington-4">
+        <div class="modal-contenido">
+            <span class="modal-cerrar">&times;</span>
+            <img src="img/obraleonora4.jpg" alt="Abajo" class="modal-img">
+            <div class="modal-info" >
+                <h3 id="titulo-modal-carrington-4">Abajo</h3>
+                <p><strong>Fecha:</strong> 1940</p>
+                <p><strong>Tipo:</strong> Óleo sobre lienzo</p>
+                <p><strong>Dimensiones:</strong> 40 cm x 59.7 cm</p>
+                <p>Una obra que refleja la traumática experiencia de Carrington en un sanatorio mental, con una atmósfera sombría y elementos que exploran la locura y la recuperación.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-carrington-5" class="modal" role="dialog" aria-modal="true" aria-labelledby="titulo-modal-carrington-5">
+        <div class="modal-contenido">
+            <span class="modal-cerrar">&times;</span>
+            <img src="img/obraleonora5.jpg" alt="Carro de Molly Malone" class="modal-img">
+            <div class="modal-info" >
+                <h3 id="titulo-modal-carrington-5">Carro de Molly Malone</h3>
+                <p><strong>Fecha:</strong> 1975</p>
+                <p><strong>Tipo:</strong> Óleo sobre lienzo</p>
+                <p><strong>Dimensiones:</strong> Desconocidas</p>
+                <p>Una pintura con simbolismo arcano y elementos animales, que evoca el arcano mayor del Tarot "El Carro", reflejando el interés de Carrington en la magia y el Tarot.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-magritte-1" class="modal" role="dialog" aria-modal="true" aria-labelledby="titulo-modal-magritte-1">
+        <div class="modal-contenido">
+            <span class="modal-cerrar">&times;</span>
+            <img src="img/obrarene.jpg" alt="Los Amantes" class="modal-img">
+            <div class="modal-info" >
+                <h3 id="titulo-modal-magritte-1">Los Amantes</h3>
+                <p><strong>Fecha:</strong> 1928</p>
+                <p><strong>Tipo:</strong> Óleo sobre lienzo</p>
+                <p><strong>Dimensiones:</strong> 54 cm x 73.4 cm</p>
+                <p>Una de las imágenes más inquietantes de Magritte, muestra a dos figuras con los rostros cubiertos por tela, intentando besarse. La obra explora temas como el amor frustrado, la imposibilidad de conocer completamente al otro y el misterio que se oculta detrás de lo visible.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-magritte-2" class="modal" role="dialog" aria-modal="true" aria-labelledby="titulo-modal-magritte-2">
+        <div class="modal-contenido">
+            <span class="modal-cerrar">&times;</span>
+            <img src="img/obrarene2.jpg" alt="El Hijo del Hombre" class="modal-img">
+            <div class="modal-info" >
+                <h3 id="titulo-modal-magritte-2">El Hijo del Hombre</h3>
+                <p><strong>Fecha:</strong> 1964</p>
+                <p><strong>Tipo:</strong> Óleo sobre lienzo</p>
+                <p><strong>Dimensiones:</strong> 116 cm x 89 cm</p>
+                <p>Un autorretrato de Magritte con su rostro cubierto por una manzana verde, explorando la idea de lo visible que se oculta y el deseo humano de ver lo que está detrás de lo aparente.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-magritte-3" class="modal" role="dialog" aria-modal="true" aria-labelledby="titulo-modal-magritte-3">
+        <div class="modal-contenido">
+            <span class="modal-cerrar">&times;</span>
+            <img src="img/obrarene3.jpg" alt="La Traición de las Imágenes" class="modal-img">
+            <div class="modal-info" >
+                <h3 id="titulo-modal-magritte-3">La Traición de las Imágenes</h3>
+                <p><strong>Fecha:</strong> 1928-1929</p>
+                <p><strong>Tipo:</strong> Óleo sobre lienzo</p>
+                <p><strong>Dimensiones:</strong> 60.3 cm x 81.12 cm</p>
+                <p>Una pipa con la inscripción "Ceci n'est pas une pipe" (Esto no es una pipa), desafiando la percepción y la relación entre el objeto, su representación y el lenguaje.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-magritte-4" class="modal" role="dialog" aria-modal="true" aria-labelledby="titulo-modal-magritte-4">
+        <div class="modal-contenido">
+            <span class="modal-cerrar">&times;</span>
+            <img src="img/obrarene4.jpg" alt="La Lámpara Filosófica" class="modal-img">
+            <div class="modal-info" >
+                <h3 id="titulo-modal-magritte-4">La Lámpara Filosófica</h3>
+                <p><strong>Fecha:</strong> 1936</p>
+                <p><strong>Tipo:</strong> Óleo sobre lienzo</p>
+                <p><strong>Dimensiones:</strong> 50 cm x 60 cm</p>
+                <p>Un autorretrato de Magritte con una nariz alargada que se fusiona con una pipa, explorando la autoconciencia y las imperfecciones humanas.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-magritte-5" class="modal" role="dialog" aria-modal="true" aria-labelledby="titulo-modal-magritte-5">
+        <div class="modal-contenido">
+            <span class="modal-cerrar">&times;</span>
+            <img src="img/obrarene5.jpg" alt="Memoria" class="modal-img">
+            <div class="modal-info" >
+                <h3 id="titulo-modal-magritte-5">Memoria</h3>
+                <p><strong>Fecha:</strong> 1942</p>
+                <p><strong>Tipo:</strong> Óleo sobre lienzo</p>
+                <p><strong>Dimensiones:</strong> 75.4 cm x 55.4 cm</p>
+                <p>Una cabeza de mujer de mármol con una herida cerca del ojo, simbolizando los recuerdos dolorosos y la fragilidad de la memoria.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-miro-1" class="modal" role="dialog" aria-modal="true" aria-labelledby="titulo-modal-miro-1">
+        <div class="modal-contenido">
+            <span class="modal-cerrar">&times;</span>
+            <img src="img/obramiro.jpg" alt="El Carnaval de Arlequín" class="modal-img">
+            <div class="modal-info" >
+                <h3 id="titulo-modal-miro-1">El Carnaval de Arlequín</h3>
+                <p><strong>Fecha:</strong> 1924-1925</p>
+                <p><strong>Tipo:</strong> Óleo sobre lienzo</p>
+                <p><strong>Dimensiones:</strong> 66 cm x 90.5 cm</p>
+                <p>Esta obra es una explosión de formas biomórficas y símbolos que parecen flotar y danzar en un espacio interior. Miró representa una "alucinación" provocada por el hambre, transformando su estudio en un escenario festivo y caótico lleno de vida y movimiento.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-miro-2" class="modal" role="dialog" aria-modal="true" aria-labelledby="titulo-modal-miro-2">
+        <div class="modal-contenido">
+            <span class="modal-cerrar">&times;</span>
+            <img src="img/obramiro2.jpg" alt="La Sonrisa de Alas Flameantes" class="modal-img">
+            <div class="modal-info" >
+                <h3 id="titulo-modal-miro-2">La Sonrisa de Alas Flameantes</h3>
+                <p><strong>Fecha:</strong> 1953</p>
+                <p><strong>Tipo:</strong> Óleo sobre lienzo</p>
+                <p><strong>Dimensiones:</strong> 35 cm x 46 cm</p>
+                <p>Una obra que representa la inocencia y la alegría, con elementos abstractos y colores vivos que evocan una sonrisa y alas de fuego.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-miro-3" class="modal" role="dialog" aria-modal="true" aria-labelledby="titulo-modal-miro-3">
+        <div class="modal-contenido">
+            <span class="modal-cerrar">&times;</span>
+            <img src="img/obramiro3.jpg" alt="Tierra Labrada" class="modal-img">
+            <div class="modal-info" >
+                <h3 id="titulo-modal-miro-3">Tierra Labrada</h3>
+                <p><strong>Fecha:</strong> 1923-1924</p>
+                <p><strong>Tipo:</strong> Óleo sobre lienzo</p>
+                <p><strong>Dimensiones:</strong> 66 cm x 92.7 cm</p>
+                <p>Una de las primeras obras surrealistas de Miró, que representa un paisaje estilizado de su granja familiar con elementos simbólicos y una mezcla de formas humanas, animales y vegetales.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-miro-4" class="modal" role="dialog" aria-modal="true" aria-labelledby="titulo-modal-miro-4">
+        <div class="modal-contenido">
+            <span class="modal-cerrar">&times;</span>
+            <img src="img/obramiro4.jpg" alt="Paisaje Catalán o El cazador" class="modal-img">
+            <div class="modal-info" >
+                <h3 id="titulo-modal-miro-4">Paisaje Catalán o El cazador</h3>
+                <p><strong>Fecha:</strong> 1923-1924</p>
+                <p><strong>Tipo:</strong> Óleo sobre lienzo</p>
+                <p><strong>Dimensiones:</strong> 64.8 cm x 100.3 cm</p>
+                <p>Una obra que marca una etapa crucial en el desarrollo artístico de Miró, con un paisaje simbólico y elementos como un ojo, una oreja y una pipa, que reflejan su herencia catalana.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-miro-5" class="modal" role="dialog" aria-modal="true" aria-labelledby="titulo-modal-miro-5">
+        <div class="modal-contenido">
+            <span class="modal-cerrar">&times;</span>
+            <img src="img/obramiro5.jpg" alt="Mujer y Perro Frente a la Luna" class="modal-img">
+            <div class="modal-info" >
+                <h3 id="titulo-modal-miro-5">Mujer y Perro Frente a la Luna</h3>
+                <p><strong>Fecha:</strong> 1935</p>
+                <p><strong>Tipo:</strong> Pochoir sobre papel</p>
+                <p><strong>Dimensiones:</strong> 48 cm x 43.5 cm</p>
+                <p>Una obra gráfica que representa una figura femenina y un perro frente a la luna, con un estilo abstracto y surrealista que explora temas de la naturaleza y la imaginación.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
